@@ -8,7 +8,7 @@ import os
 load_dotenv()
 
 def extract_articles():
-    url = 'https://newsapi.org/v2/everything?q=tesla&from=2026-05-14&sortBy=publishedAt&apiKey=2bb8835c1ed54fdf84fe05c29f655ee2'
+    url = os.getenv('URL')
     response = requests.get(url)
     # print(response.status_code)
     data = response.json()

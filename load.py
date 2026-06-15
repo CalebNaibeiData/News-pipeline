@@ -17,4 +17,4 @@ def load_articles(articles_df):
             )
 
 
-   articles_df.to_sql('articles_main', conn=engine, if_exists='replace',index=False) 
+   articles_df.to_sql('articles_main', con=engine, if_exists='replace', index=False) 
